@@ -1,7 +1,7 @@
 # vb-code
 vb code 
 
-sql---
+```sql
 Public Class Form1
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
@@ -26,7 +26,9 @@ Public Class Form1
     End Sub
 End Class
 
-sql---
+```
+
+```sql
 
     Private Sub AddFormToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles AddFormToolStripMenuItem.Click
         Dim objadd As New Frmadd
@@ -46,3 +48,5 @@ sql---
         End If
     End Sub
 End Class
+
+```
